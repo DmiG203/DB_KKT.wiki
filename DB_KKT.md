@@ -102,6 +102,6 @@
 ## ViewuUnusedTerminalsForMoreThan14Days
 # Процедуры
 ## GetAddsID
-Возвращает ID (@addsID) адреса (@adds) из таблицы [Adds](https://github.com/DmiG203/DB_KKT/wiki/DB_KKT#adds). При необходимости его добавляет
+Возвращает ID (@addsID) адреса (@adds) из таблицы [Adds](https://github.com/DmiG203/DB_KKT/wiki/DB_KKT#adds). Добавляет адрес в таблицу, если такого не нашлось.
 * @adds nvarchar(MAX)
 * @addsID int output
