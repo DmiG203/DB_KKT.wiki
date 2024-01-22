@@ -9,7 +9,7 @@
 Комментарии
 * RID
 * TableID    - ID таблицы:
-* * 1 - Kkm
+  * 1 - Kkm
 * * 2 - Fn
 * * 3 - RepReg
 * * 4 - PC_Info
