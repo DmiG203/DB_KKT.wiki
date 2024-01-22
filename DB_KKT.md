@@ -1,6 +1,6 @@
 # Таблицы
 ## Adds
-Адреса
+Адреса. Запрашивать ID адреса через процедуру [GetAddsID](https://github.com/DmiG203/DB_KKT/wiki/DB_KKT#GetAddsID)
 * RID
 * Adds - Адрес
 ## Commands
