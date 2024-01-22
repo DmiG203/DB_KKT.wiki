@@ -6,7 +6,7 @@
 ## Commands
 ## CommandsRun
 ## Comments
-Комментарии
+Комментарии. Запрашивать ID адреса через процедуру [GetCommentID](https://github.com/DmiG203/DB_KKT/wiki/DB_KKT#GetCommentID)
 * RID
 * TableID    - ID таблицы:
   * 1 - Kkm
@@ -105,3 +105,8 @@
 Возвращает ID (@addsID) адреса (@adds) из таблицы [Adds](https://github.com/DmiG203/DB_KKT/wiki/DB_KKT#adds). Добавляет адрес в таблицу, если такого не нашлось.
 * @adds nvarchar(MAX)
 * @addsID int output
+## GetCommentID
+Возвращает ID (@CommentID) адреса (@Comment) из таблицы [Comments](https://github.com/DmiG203/DB_KKT/wiki/DB_KKT#Comments). Добавляет адрес в таблицу, если такого не нашлось.
+* @Comment nvarchar(MAX)
+* @CommentID int output
+* @TableID int
