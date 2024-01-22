@@ -49,4 +49,24 @@
 ## Xml_Files
 
 # Вьюшки
+## GetFnList
+## GetKkmLic
+## GetKkmList
+## GetLocKKM
+## View_Logs
+## View_RepReg
+## ViewCommandsRun
+## ViewDocHistory
+## ViewUnconfirmedDoc
+## ViewUnconfirmedDocHistory
+
+## GetBTCurrentInfo
+## GetPCCurrentInfo
+## view_external_logs
+## ViewExternalLogLEvel
+## ViewExternalLogsServerList
+## ViewKiosDevicesOn
+## ViewServersSN
+## ViewWinSATResultParams
+## ViewuUnusedTerminalsForMoreThan14Days
 # Процедуры
