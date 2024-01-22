@@ -10,10 +10,10 @@
 * RID
 * TableID    - ID таблицы:
   * 1 - Kkm
-* * 2 - Fn
-* * 3 - RepReg
-* * 4 - PC_Info
-* * 5 - BT'
+  * 2 - Fn
+  * 3 - RepReg
+  * 4 - PC_Info
+  * 5 - BT'
 * ItemID     - ID сущности, к которому относится комментарий
 * Comment    - Комментарий
 * AddDate    - Дата добавления
