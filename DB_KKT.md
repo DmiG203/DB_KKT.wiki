@@ -101,3 +101,7 @@
 ## ViewWinSATResultParams
 ## ViewuUnusedTerminalsForMoreThan14Days
 # Процедуры
+## GetAddsID
+Возвращает ID (@addsID) адреса (@adds) из таблицы [Adds](https://github.com/DmiG203/DB_KKT/wiki/DB_KKT#adds). При необходимости его добавляет
+* @adds nvarchar(MAX)
+* @addsID int output
