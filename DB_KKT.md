@@ -1,5 +1,8 @@
 # Таблицы
 ## Adds
+Таблица с адресами. 
+* RID
+* Adds - Адрес
 ## Commands
 ## CommandsRun
 ## Comments
