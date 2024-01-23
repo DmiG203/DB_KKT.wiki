@@ -112,11 +112,22 @@
 ## GetCashSettings
 ## GetCommandRun
 ## GetCommentID
-Возвращает ID (@CommentID) адреса (@Comment) из таблицы [Comments](https://github.com/DmiG203/DB_KKT/wiki/DB_KKT#Comments). Добавляет адрес в таблицу, если такого не нашлось.
+Возвращает ID (@CommentID) комментария (@Comment) из таблицы [Comments](https://github.com/DmiG203/DB_KKT/wiki/DB_KKT#Comments). Добавляет комментарий в таблицу, если такого не нашлось.
 * @Comment nvarchar(MAX)
 * @CommentID int output
 * @TableID int
 ## GetCompID
+Возвращает ID (@CompID) компьютера (@CompName) из таблицы [Computers](https://github.com/DmiG203/DB_KKT/wiki/DB_KKT#Computers). Добавляет компьютер в таблицу, если такого не нашлось. @ShtrihDrvVer, @AtolDrvVer - если передано, и есть необходимость - запись будет обновлена.
+* @Action nvarchar(MAX) output - текстовый ответ процедуры
+* @CompID int output - id компьютера
+* @CompName nvarchar(max) - Имя компьютера
+* @OP int (по умолчанию: null) - Номер ОП
+* @Source nvarchar(MAX) - Источник записи
+* @ShtrihDrvVer nvarchar(max) (по умолчанию: null) - версия драйвера Штрих
+* @AtolDrvVer nvarchar(max) (по умолчанию: null) - версия драйвера Атол
+@Comment nvarchar(MAX)
+@CommentID int output
+@TableID int
 ## GetKKMOFDName
 ## GetKKMSettings
 ## GetRnmID
