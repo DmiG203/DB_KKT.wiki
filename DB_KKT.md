@@ -100,13 +100,46 @@
 ## ViewServersSN
 ## ViewWinSATResultParams
 ## ViewuUnusedTerminalsForMoreThan14Days
+
 # Процедуры
+## AddFn
+## AddKKM
+## AddRepReg
 ## GetAddsID
 Возвращает ID (@addsID) адреса (@adds) из таблицы [Adds](https://github.com/DmiG203/DB_KKT/wiki/DB_KKT#adds). Добавляет адрес в таблицу, если такого не нашлось.
 * @adds nvarchar(MAX)
 * @addsID int output
+## GetCashSettings
+## GetCommandRun
 ## GetCommentID
 Возвращает ID (@CommentID) адреса (@Comment) из таблицы [Comments](https://github.com/DmiG203/DB_KKT/wiki/DB_KKT#Comments). Добавляет адрес в таблицу, если такого не нашлось.
 * @Comment nvarchar(MAX)
 * @CommentID int output
 * @TableID int
+## GetCompID
+## GetKKMOFDName
+## GetKKMSettings
+## GetRnmID
+## GetTextID
+## GetWorkMode
+## SetStatusNotUseKkm
+## UpdateRepReg
+
+## AddBankTerminal
+## AddDriverBankTerminal
+## AddExternalRunLog
+## AddHDD
+## AddInfoCPU
+## AddLogEvent
+## AddManuallyBankTerminal
+## AddPC
+## AddPremieraConfig
+## AddWinSAT
+## AddXmlFile
+## GetBTInstallationDate
+## GetCorrectLoggingParams
+## GetNeedOfChangePremieraConfig
+## GetNeedOfDeleteDSIFiles
+## GetNeedOfRunWinSAT
+## MoveUnDoc
+## SetSuccessOfTheChanges
