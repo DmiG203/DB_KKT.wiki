@@ -131,6 +131,31 @@
 ## GetKKMOFDName
 ## GetKKMSettings
 ## GetRnmID
+Возвращает ID (RNMid) РНМ из таблицы [FNSData](https://github.com/DmiG203/DB_KKT/wiki/DB_KKT#FNSData). Добавляет РНМ в БД при необходимости. Обновляет переданные данные, если различаются.
+* @CodeNO	char(4)
+* @DateReg	datetime	= null
+* @Adds		nvarchar(max)
+* @RNM		char(16)	= null	- в файле ФНС встречаются записи без РНМ, когда запрос был неудачный запрос.
+* @KkmSn	nvarchar(max)
+* @KkmModel	nvarchar(max)
+* @DateExpired	date		= null
+* @Status	nvarchar(max)
+* @Ofd		nvarchar(max)	= null
+* @FnSn		char(16)	= null
+* @OpKpp	char(9)
+* @OpInn	char(10)
+* @PlaceName	nvarchar(max)	= null
+* @RegMode	int		= null
+* @Result	nvarchar(max)	OUTPUT
+* @RNMid	int		OUTPUT
+* @bUpdate	bit		OUTPUT
+
+Коды ответов: 
+*	0	- Обновление не требуется или передан пустой РНМ
+*	1	- РНМ обновлен
+*	-1	- Не найден ККМ
+*	-2	- Не найден ФН
+*	-3	- Не найден ОП
 ## GetTextID
 ## GetWorkMode
 ## SetStatusNotUseKkm
